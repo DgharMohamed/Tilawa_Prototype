@@ -541,6 +541,14 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.1"
+  quranlab_tajweedformer:
+    dependency: "direct main"
+    description:
+      name: quranlab_tajweedformer
+      sha256: "71aae5d7cd5055e31d9be2770c004778234336864869305b70d388b062640bbb"
+      url: "https://pub.dev"
+    source: hosted
+    version: "4.1.0"
   record:
     dependency: "direct main"
     description:

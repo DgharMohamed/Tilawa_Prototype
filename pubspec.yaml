@@ -40,6 +40,7 @@ dependencies:
   audioplayers: ^6.1.0
   sherpa_onnx: ^2.0.3
   liquid_glass_renderer: ^1.0.0-dev.3
+  quranlab_tajweedformer: ^4.1.0
 
 dev_dependencies:
   flutter_test:

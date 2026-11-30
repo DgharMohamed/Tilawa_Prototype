@@ -46,3 +46,9 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Quran Lab SDK Key
+quranlab.json
+quranlab.*.json
+quranlab-sdk.checked
+

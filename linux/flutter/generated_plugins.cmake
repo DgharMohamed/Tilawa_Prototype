@@ -9,6 +9,7 @@ list(APPEND FLUTTER_PLUGIN_LIST
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST
   jni
+  quranlab_tajweedformer
   sherpa_onnx_linux
 )
 
